@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Nisa ❤️</title>
+  <style>
+    :root { color-scheme: light dark }
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-image:
+        url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><g opacity='0.18'><circle cx='60' cy='36' r='18' fill='%23ff8db3'/><circle cx='60' cy='84' r='18' fill='%23ff8db3'/><circle cx='36' cy='60' r='18' fill='%23ff8db3'/><circle cx='84' cy='60' r='18' fill='%23ff8db3'/><circle cx='60' cy='60' r='8' fill='%23ffb3c7'/></g></svg>"),
+        radial-gradient(1200px 800px at 50% 40%, #ffd1e1, #ff9cc1, #ff6fa3);
+      background-size: 160px 160px, cover;
+      background-repeat: repeat, no-repeat;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .card {
+      position: relative;
+      width: min(640px, 92vw);
+      padding: 30px 20px;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(12px);
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+      z-index: 10;
+    }
+
+    .valentine-img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 25px;
+      margin-bottom: 15px;
+      border: 5px solid #fff;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(24px, 5vw, 36px);
+      color: #d83c6b;
+    }
+
+    .names {
+      font-size: 20px;
+      color: #b0305a;
+      font-weight: bold;
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+
+    
+
+    .buttons { height: 160px; position: relative; }
+    
+    button {
+      position: fixed;
+      min-width: 130px;
+      padding: 14px 24px;
+      border-radius: 999px;
+      border: none;
+      font-size: 18px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+      color: #fff;
+      transition: transform .2s cubic-bezier(0.175, 0.885, 0.32, 1.275), left 0.3s ease, top 0.3s ease;
+    }
+
+    #yes { background: #ff4d82; z-index: 1000; }
+    #no { background: #7f8c8d; z-index: 999 }
+
+    .overlay {
+      position: fixed;
+      inset: 0;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      backdrop-filter: blur(8px);
+      background: rgba(0,0,0,.8);
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    .nag-gif { width: 280px; border-radius: 20px; margin-bottom: 25px; }
+
+    .heart {
+      position: fixed;
+      font-size: 25px;
+      animation: float 4s linear forwards;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    @keyframes float {
+      from { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+      to { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+    }
+
+    .final-container { 
+      display: none; 
+      animation: pop 0.6s ease; 
+      min-height: 320px;
+      flex-direction: column; 
+      align-items: center; 
+      justify-content: center; 
+      gap: 8px;
+    }
+    .final-container.show { display: flex }
+    #finalContent .valentine-img {
+      width: 220px; 
+      height: 220px; 
+      margin-bottom: 8px;
+    }
+    .final-text { 
+      font-size: 42px; 
+      font-weight: 800; 
+      color: #d83c6b; 
+      margin-top: 4px; 
+      text-align: center;
+      line-height: 1.2;
+    }
+    .final-subtext { 
+      font-size: 18px; 
+      color: #b0305a; 
+      margin-top: 6px; 
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="card">
+    <div id="initialContent">
+      <div class="names">To: Nisa ❤️ From: Yassine</div>
+      
+      
+
+      <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Cat" class="valentine-img">
+      <h1>Will you be my valentine? 🌹</h1>
+      
+      <div class="buttons">
+        <button id="yes">Yes</button>
+        <button id="no">No</button>
+      </div>
+    </div>
+
+    <div id="finalContent" class="final-container">
+      <img src="https://media1.tenor.com/m/lZOUQuetSSQAAAAC/jibla-jumping-cat.gif" alt="Jibla Jumping Cat" class="valentine-img">
+      <div class="final-text">我爱你宝贝 💖</div>
+      <div class="final-subtext">Love you, Nisa!</div>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay">
+    <img src="https://media1.tenor.com/m/dhuQV_msfiUAAAAd/cat-gun.gif" class="nag-gif">
+    <div style="color: white; font-size: 22px; font-weight: bold;">Stop messing with me, Nisa! 🌸💖</div>
+  </div>
+
+  <script>
+
+    const yes = document.getElementById('yes');
+    const no = document.getElementById('no');
+    const overlay = document.getElementById('overlay');
+    const initialContent = document.getElementById('initialContent');
+    const finalContent = document.getElementById('finalContent');
+    const card = document.getElementById('card');
+    const title = card.querySelector('h1');
+    
+    let accepted = false;
+    let moves = 0;
+    
+
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerHTML = ['💖','💗','❤️','💕','🌹'][Math.floor(Math.random()*5)];
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = (Math.random() * 20 + 20) + 'px';
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 4000);
+    }
+
+    function moveNo() {
+      if (accepted) return;
+      moves++;
+
+      const vw = window.innerWidth, vh = window.innerHeight;
+      const rect = no.getBoundingClientRect();
+      const margin = 60;
+      
+      no.style.left = Math.floor(Math.random() * (vw - rect.width - margin * 2)) + margin + 'px';
+      no.style.top = Math.floor(Math.random() * (vh - rect.height - margin * 2)) + margin + 'px';
+      
+      if (moves % 4 === 0) {
+        overlay.style.display = 'flex';
+        setTimeout(() => overlay.style.display = 'none', 2000);
+      }
+    }
+
+    function positionButtons() {
+      if (accepted) return;
+      const vw = window.innerWidth, vh = window.innerHeight;
+      const gap = 160;
+      const titleRect = title.getBoundingClientRect();
+      const y = Math.round(titleRect.bottom + 24);
+      const yesRect = yes.getBoundingClientRect();
+      const noRect = no.getBoundingClientRect();
+      const halfYes = Math.round((yesRect.width || 130) / 2);
+      const halfNo = Math.round((noRect.width || 130) / 2);
+      const cardRect = card.getBoundingClientRect();
+      const x = Math.round(cardRect.left + cardRect.width / 2);
+      yes.style.left = (x - gap / 2 - halfYes) + 'px';
+      yes.style.top = y + 'px';
+      no.style.left = (x + gap / 2 - halfNo) + 'px';
+      no.style.top = y + 'px';
+    }
+
+    window.addEventListener('load', positionButtons);
+    window.addEventListener('resize', positionButtons);
+
+    document.addEventListener('mousemove', (e) => {
+      if (accepted) return;
+      const r = no.getBoundingClientRect();
+      if (Math.abs(e.clientX - (r.left + r.width/2)) < 85 && Math.abs(e.clientY - (r.top + r.height/2)) < 55) moveNo();
+    });
+
+    no.addEventListener('mouseenter', moveNo);
+    no.addEventListener('mousemove', moveNo);
+    no.addEventListener('mousedown', moveNo);
+    no.addEventListener('touchstart', (e) => { e.preventDefault(); moveNo(); }, { passive: false });
+    no.addEventListener('click', (e) => { e.preventDefault(); moveNo(); });
+
+    yes.addEventListener('click', () => {
+      accepted = true;
+      initialContent.style.display = 'none';
+      finalContent.classList.add('show');
+      card.style.background = 'rgba(255, 255, 255, 0.9)';
+      setInterval(createHeart, 200);
+    });
+  </script>
+</body>
+</html>
